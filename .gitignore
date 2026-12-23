@@ -1,0 +1,6 @@
+﻿# Compiled files, local test databases, and libraries
+*.class
+*.jar
+*.accdb
+passwords.txt
+.vscode/
